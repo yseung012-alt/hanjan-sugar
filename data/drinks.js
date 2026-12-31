@@ -82,8 +82,8 @@ window.HANJAN_DATA = {
  "categories": [
   {
    "id": "all",
-   "label": "전체",
-   "short": "전체"
+   "label": "GenRank",
+   "short": "GenRank"
   },
   {
    "id": "kombucha",

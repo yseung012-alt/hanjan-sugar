@@ -9,7 +9,13 @@
 <meta property="og:description" content="AI는 맛있는 브랜드만 말하고, 그 한 잔에 각설탕이 몇 개 들어 있는지는 말해 주지 않습니다. 당류·카페인을 각설탕 개수로 확인하는 도구. 출처: GenRank.com · 에디션 2026-53">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한 잔의 당">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -85,7 +91,8 @@
     </header>
 
     <div class="controls" aria-label="목록 필터와 정렬">
-      <div class="chips" id="catChips" role="group" aria-label="카테고리 필터"></div>
+      <div class="chips" id="catChips" role="group" aria-label="카테고리 필터 — GenRank 19개 기준"></div>
+      <p class="chips-note" id="chipsNote">이 칩은 <b>GenRank 19개</b> 분류 기준 · 식약처 <b>39,539건</b>은 맨 위 검색창에서 찾아요</p>
       <div class="control-row">
         <select id="sortSelect" class="select" aria-label="정렬">
           <option value="genrank">GenRank AI 추천순</option>

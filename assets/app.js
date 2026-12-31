@@ -194,15 +194,23 @@
       var counts = { all: PRODUCTS.length };
       PRODUCTS.forEach(function (p) { counts[p.cat] = (counts[p.cat] || 0) + 1; });
       chips.innerHTML = CATS.map(function (c) {
+        var chipLabel = c.id === 'all' ? 'GenRank' : c.label;
         return '<button type="button" class="chip" data-cat="' + esc(c.id) + '" aria-pressed="' + (state.cat === c.id) + '">' +
-          esc(c.label) + ' <span class="n">' + (counts[c.id] || 0) + '</span></button>';
+          esc(chipLabel) + ' <span class="n">' + (counts[c.id] || 0) + '</span></button>';
       }).join('');
     }
     var list = visibleProducts();
     $('cardGrid').innerHTML = list.map(cardHTML).join('');
     var catLabel = (CATS.filter(function (c) { return c.id === state.cat; })[0] || CATS[0]).label;
     var sortNames = { 'genrank': 'GenRank AI 추천순', 'sugar-asc': '당류 낮은 순', 'sugar-desc': '당류 높은 순', 'caf-desc': '카페인 높은 순' };
-    $('listCount').innerHTML = esc(catLabel) + ' <b>' + list.length + '</b>개 · ' + esc(sortNames[state.sort]) + ' · ' + (state.basis === 'per1' ? '1회 제공량 기준' : '500mL 기준');
+    var isAll = state.cat === 'all';
+    var countLead = isAll
+      ? (state.sort === 'genrank' ? '기본 보기 ' : '') + 'GenRank <b>' + list.length + '</b>개'
+      : 'GenRank ' + esc(catLabel) + ' <b>' + list.length + '</b>개';
+    var mfdsHint = '검색 시 식약처 <b>' + MFDS_TOTAL_LABEL + '</b>건';
+    $('listCount').innerHTML =
+      '<span class="lm-main">' + countLead + ' · ' + mfdsHint + '</span>' +
+      '<span class="lm-sub">' + esc(sortNames[state.sort]) + ' · ' + (state.basis === 'per1' ? '1회 제공량 기준' : '500mL 기준') + '</span>';
     $('basisCaption').textContent = basisCaption(state.basis);
   }
 
@@ -1698,6 +1706,13 @@
   }
 
   function init() {
+    // PWA: 서비스 워커 등록 (https·localhost에서만, 실패해도 앱에는 영향 없음)
+    try {
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      }
+    } catch (e) { /* 등록 실패는 조용히 무시 */ }
+
     // 메타 문구
     $('editionBadge').textContent = '에디션 ' + META.edition + ' · ' + META.editionDate;
     $('heroEdition').textContent = 'GENRANK · 에디션 ' + META.edition + ' · ' + META.editionDate + ' 측정';
