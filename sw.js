@@ -4,7 +4,7 @@
    → 새 sw.js가 설치·활성화되면서 예전 버전의 캐시가 자동 삭제됩니다. */
 'use strict';
 
-var VERSION = 'v2-3-pwa';
+var VERSION = 'v2-4-pwa';
 var SHELL_CACHE = 'hanjan-sugar-shell-' + VERSION;
 var MFDS_CACHE = 'hanjan-sugar-mfds-' + VERSION;
 var PREFIX = 'hanjan-sugar-';
