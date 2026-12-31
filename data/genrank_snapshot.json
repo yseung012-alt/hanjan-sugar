@@ -1,0 +1,1248 @@
+{
+ "schema": "hanjan-genrank-snapshot/1",
+ "source": "GenRank.com API v2 (https://www.genrank.com/api/v2, language=ko)",
+ "attribution": "Source: GenRank.com",
+ "fetched_at": "2026-12-31T09:42:58+00:00",
+ "edition": "2026-53",
+ "edition_date": "2026-12-27",
+ "week_start": "2026-12-27",
+ "methodology_version": "7.3",
+ "api_version": "v2",
+ "panel": [
+  {
+   "name": "GPT-6 Luna",
+   "model_id": "openai/gpt-6-luna",
+   "weight": 0.25,
+   "weight_pct": 25.0
+  },
+  {
+   "name": "Naver AI Briefing",
+   "model_id": "serpapi/naver-ai-overview",
+   "weight": 0.23,
+   "weight_pct": 23.0
+  },
+  {
+   "name": "Claude Haiku 5.5",
+   "model_id": "anthropic/claude-haiku-5.5",
+   "weight": 0.19,
+   "weight_pct": 19.0
+  },
+  {
+   "name": "Gemini 3.5 Flash-Lite",
+   "model_id": "google/gemini-3.5-flash-lite",
+   "weight": 0.16,
+   "weight_pct": 16.0
+  },
+  {
+   "name": "Google AI Overviews",
+   "model_id": "serpapi/google-ai-overview",
+   "weight": 0.09,
+   "weight_pct": 9.0
+  },
+  {
+   "name": "Naver AI Tab",
+   "model_id": "serpapi/naver-ai-mode",
+   "weight": 0.08,
+   "weight_pct": 8.0
+  }
+ ],
+ "panel_text": "GPT-6 Luna 25% · Naver AI Briefing 23% · Claude Haiku 5.5 19% · Gemini 3.5 Flash-Lite 16% · Google AI Overviews 9% · Naver AI Tab 8%",
+ "pages": {
+  "tea_category": "https://www.genrank.com/ko-kr/c/products-food-tea",
+  "kombucha_question": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+  "fruit_tea_question": "https://www.genrank.com/ko-kr/q/food-tea-best-fruit-tea",
+  "softdrinks_category": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+  "energy_drinks_category": "https://www.genrank.com/ko-kr/c/products-food-energy-drinks"
+ },
+ "categories": {
+  "products-food-tea": {
+   "key": "products-food-tea",
+   "name": "차(티)",
+   "name_en": "Tea",
+   "questions": 8,
+   "brands": 270,
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "page_url": "https://www.genrank.com/ko-kr/c/products-food-tea",
+   "top10": [
+    {
+     "rank": 1,
+     "brand": "Osulloc",
+     "slug": "osulloc",
+     "id": "324eed08-c4cd-4619-a3b6-26d0dffc1725",
+     "score": 206.761,
+     "previous_rank": 1,
+     "entity_url": "https://www.genrank.com/ko-kr/e/osulloc"
+    },
+    {
+     "rank": 2,
+     "brand": "Twinings",
+     "slug": "twinings-2",
+     "id": "f74dd7ac-7cd4-4343-bb4e-07ce2172a9fd",
+     "score": 112.2008,
+     "previous_rank": 2,
+     "entity_url": "https://www.genrank.com/ko-kr/e/twinings-2"
+    },
+    {
+     "rank": 3,
+     "brand": "TWG",
+     "slug": "twg",
+     "id": "2ab726cd-ce0e-44e6-b267-f76437f6f020",
+     "score": 87.9458,
+     "previous_rank": 3,
+     "entity_url": "https://www.genrank.com/ko-kr/e/twg"
+    },
+    {
+     "rank": 4,
+     "brand": "티젠",
+     "slug": "티젠",
+     "id": "1d4c7e9f-daa2-4d86-a17a-91c4be3483dc",
+     "score": 84.8606,
+     "previous_rank": 5,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8B%B0%EC%A0%A0"
+    },
+    {
+     "rank": 5,
+     "brand": "요기티",
+     "slug": "요기티",
+     "id": "d448a873-b3dc-4bfe-9379-260b84f59857",
+     "score": 70.8494,
+     "previous_rank": 6,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%9A%94%EA%B8%B0%ED%8B%B0"
+    },
+    {
+     "rank": 6,
+     "brand": "동서식품 (카누/맥심)",
+     "slug": "동서식품-카누-맥심",
+     "id": "087e79f0-40a7-4656-9bf5-0e05cb9e9b4c",
+     "score": 63.7504,
+     "previous_rank": 4,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8F%99%EC%84%9C%EC%8B%9D%ED%92%88-%EC%B9%B4%EB%88%84-%EB%A7%A5%EC%8B%AC"
+    },
+    {
+     "rank": 7,
+     "brand": "마리아쥬 프레르",
+     "slug": "마리아쥬-프레르",
+     "id": "158155db-b955-4fdc-a0e0-9836b1619392",
+     "score": 47.2388,
+     "previous_rank": 8,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%A7%88%EB%A6%AC%EC%95%84%EC%A5%AC-%ED%94%84%EB%A0%88%EB%A5%B4"
+    },
+    {
+     "rank": 8,
+     "brand": "Harney & Sons",
+     "slug": "harney-sons-2",
+     "id": "76dc73dc-1e76-4601-8f87-bbf548264573",
+     "score": 47.1771,
+     "previous_rank": 7,
+     "entity_url": "https://www.genrank.com/ko-kr/e/harney-sons-2"
+    },
+    {
+     "rank": 9,
+     "brand": "Fortnum & Mason",
+     "slug": "fortnum-mason-2",
+     "id": "02055a14-7bbb-4a4e-8981-594cf654f1d5",
+     "score": 41.1045,
+     "previous_rank": 13,
+     "entity_url": "https://www.genrank.com/ko-kr/e/fortnum-mason-2"
+    },
+    {
+     "rank": 10,
+     "brand": "담터",
+     "slug": "담터",
+     "id": "32b5faf3-aa4b-437e-9393-0630d3db931b",
+     "score": 40.3133,
+     "previous_rank": 12,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8B%B4%ED%84%B0"
+    }
+   ],
+   "rankings_total": 270,
+   "questions_list": [
+    {
+     "slug": "food-tea-best-general",
+     "text": "맛있는 티 브랜드 추천해 줘",
+     "rank_score": 100
+    },
+    {
+     "slug": "food-tea-best-fruit-tea",
+     "text": "유자차 맛있는 브랜드 추천해 줘",
+     "rank_score": 85.71
+    },
+    {
+     "slug": "food-tea-best-green-tea",
+     "text": "맛있는 녹차 브랜드 추천해 줘",
+     "rank_score": 73.22
+    },
+    {
+     "slug": "food-tea-best-gift-set",
+     "text": "고급스러운 티 선물세트 추천해 줘",
+     "rank_score": 64.29
+    },
+    {
+     "slug": "food-tea-best-grain-tea-2",
+     "text": "보리차나 옥수수차 티백 브랜드 추천해 줘",
+     "rank_score": 42.86
+    },
+    {
+     "slug": "food-tea-best-kombucha",
+     "text": "맛있는 콤부차 브랜드 추천해 줘",
+     "rank_score": 41.07
+    },
+    {
+     "slug": "food-tea-best-herbal-tea",
+     "text": "소화에 좋은 허브티 브랜드 추천해 줘",
+     "rank_score": 25
+    },
+    {
+     "slug": "tea-brands-relaxation-winding-down-ko",
+     "text": "휴식할 때 마시기 좋은 차 브랜드는?",
+     "rank_score": 7.15
+    }
+   ]
+  },
+  "products-food-softdrinks": {
+   "key": "products-food-softdrinks",
+   "name": "탄산음료 및 주스",
+   "name_en": "Soft Drinks & Juices",
+   "questions": 8,
+   "brands": 435,
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "page_url": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+   "top10": [
+    {
+     "rank": 1,
+     "brand": "나랑드 사이다 제로",
+     "slug": "나랑드-사이다-제로",
+     "id": "91c6c9b9-b700-4ebf-926a-b5cd872d9379",
+     "score": 131.123,
+     "previous_rank": 1,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%82%98%EB%9E%91%EB%93%9C-%EC%82%AC%EC%9D%B4%EB%8B%A4-%EC%A0%9C%EB%A1%9C"
+    },
+    {
+     "rank": 2,
+     "brand": "펩시 제로슈거 라임향",
+     "slug": "펩시-제로슈거-라임향",
+     "id": "19b94014-1e7b-4db9-8fe6-8018bde4cfbd",
+     "score": 120.854,
+     "previous_rank": 2,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8E%A9%EC%8B%9C-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0-%EB%9D%BC%EC%9E%84%ED%96%A5"
+    },
+    {
+     "rank": 3,
+     "brand": "빅토리아",
+     "slug": "빅토리아",
+     "id": "aebf8b07-5d77-4fb3-b34b-bfd2e6c34d92",
+     "score": 97.1049,
+     "previous_rank": 3,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%B9%85%ED%86%A0%EB%A6%AC%EC%95%84"
+    },
+    {
+     "rank": 4,
+     "brand": "초정탄산수",
+     "slug": "초정탄산수",
+     "id": "69d7b731-e516-4821-9b39-a878f5a97eed",
+     "score": 84.4941,
+     "previous_rank": 4,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%B4%88%EC%A0%95%ED%83%84%EC%82%B0%EC%88%98"
+    },
+    {
+     "rank": 5,
+     "brand": "싱하 소다워터",
+     "slug": "싱하-소다워터",
+     "id": "8d6445d2-af0b-410c-88e6-007956119542",
+     "score": 77.6978,
+     "previous_rank": 5,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%8B%B1%ED%95%98-%EC%86%8C%EB%8B%A4%EC%9B%8C%ED%84%B0"
+    },
+    {
+     "rank": 6,
+     "brand": "돈시몬",
+     "slug": "돈시몬",
+     "id": "f56ef039-339d-47b1-b18a-af704086d87b",
+     "score": 67.4497,
+     "previous_rank": 6,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8F%88%EC%8B%9C%EB%AA%AC"
+    },
+    {
+     "rank": 7,
+     "brand": "코카콜라 제로슈거",
+     "slug": "코카콜라-제로슈거",
+     "id": "30619b62-6205-45a1-864a-7289fa75837b",
+     "score": 56.2373,
+     "previous_rank": 7,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0"
+    },
+    {
+     "rank": 8,
+     "brand": "노브랜드",
+     "slug": "노브랜드",
+     "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+     "score": 52.994,
+     "previous_rank": 10,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%85%B8%EB%B8%8C%EB%9E%9C%EB%93%9C"
+    },
+    {
+     "rank": 9,
+     "brand": "닥터페퍼",
+     "slug": "닥터페퍼",
+     "id": "047230ec-90df-4954-80e2-0a628e9999bf",
+     "score": 49.2596,
+     "previous_rank": 9,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A5%ED%84%B0%ED%8E%98%ED%8D%BC"
+    },
+    {
+     "rank": 10,
+     "brand": "밀키스 제로",
+     "slug": "밀키스-제로",
+     "id": "9db8922c-de31-485c-a9fb-f6f58c32d119",
+     "score": 45.212,
+     "previous_rank": 11,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%B0%80%ED%82%A4%EC%8A%A4-%EC%A0%9C%EB%A1%9C"
+    }
+   ],
+   "rankings_total": 435,
+   "questions_list": [
+    {
+     "slug": "food-softdrinks-best-sparkling-water",
+     "text": "맛있는 탄산수 추천해 줘",
+     "rank_score": 100
+    },
+    {
+     "slug": "soft-drinks-juices-offer-value-ko",
+     "text": "가성비 좋은 탄산음료와 주스는?",
+     "rank_score": 71.43
+    },
+    {
+     "slug": "food-softdrinks-best-zero-soda",
+     "text": "요즘 나온 제로 음료 중에 맛있는 거 추천해 줘",
+     "rank_score": 71.43
+    },
+    {
+     "slug": "food-softdrinks-best-sparkling-water-2",
+     "text": "탄산 센 탄산수 추천해 줘",
+     "rank_score": 50
+    },
+    {
+     "slug": "food-softdrinks-transactional-zero-soda",
+     "text": "박스로 사두기 좋은 가성비 제로 탄산음료 추천해 줘",
+     "rank_score": 46.43
+    },
+    {
+     "slug": "soft-drinks-juices-ko",
+     "text": "가장 맛있는 탄산음료와 주스는?",
+     "rank_score": 35.72
+    },
+    {
+     "slug": "food-softdrinks-best-fruit-juice-2",
+     "text": "아이들 마시기 좋은 과일주스 추천해 줘",
+     "rank_score": 21.43
+    },
+    {
+     "slug": "food-softdrinks-transactional-fruit-juice",
+     "text": "가성비 좋은 착즙 주스 브랜드 뭐야?",
+     "rank_score": 3.57
+    }
+   ]
+  },
+  "products-food-energy-drinks": {
+   "key": "products-food-energy-drinks",
+   "name": "에너지 및 스포츠 음료",
+   "name_en": "Energy & Sports Drinks",
+   "questions": 8,
+   "brands": 321,
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "page_url": "https://www.genrank.com/ko-kr/c/products-food-energy-drinks",
+   "top10": [
+    {
+     "rank": 1,
+     "brand": "몬스터 에너지 울트라",
+     "slug": "몬스터-에너지-울트라",
+     "id": "87391043-3e75-4e87-86ad-609879a369aa",
+     "score": 169.384,
+     "previous_rank": 1,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%AA%AC%EC%8A%A4%ED%84%B0-%EC%97%90%EB%84%88%EC%A7%80-%EC%9A%B8%ED%8A%B8%EB%9D%BC"
+    },
+    {
+     "rank": 2,
+     "brand": "Red Bull Sugarfree",
+     "slug": "red-bull-sugarfree-2",
+     "id": "a46ce80c-2e5f-4be4-82d5-7c501360e2f8",
+     "score": 110.9226,
+     "previous_rank": 2,
+     "entity_url": "https://www.genrank.com/ko-kr/e/red-bull-sugarfree-2"
+    },
+    {
+     "rank": 3,
+     "brand": "핫식스 더킹 제로",
+     "slug": "핫식스-더킹-제로",
+     "id": "d7fb50b9-23bb-4895-8bd1-fd18f5d19b8b",
+     "score": 107.4638,
+     "previous_rank": 3,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%95%AB%EC%8B%9D%EC%8A%A4-%EB%8D%94%ED%82%B9-%EC%A0%9C%EB%A1%9C"
+    },
+    {
+     "rank": 4,
+     "brand": "레드불",
+     "slug": "레드불",
+     "id": "9690b002-15bf-4b87-b699-b450effac82e",
+     "score": 81.7908,
+     "previous_rank": 4,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%93%9C%EB%B6%88"
+    },
+    {
+     "rank": 5,
+     "brand": "박카스 (박카스F)",
+     "slug": "박카스-박카스f",
+     "id": "49ae10cc-8046-4838-ab11-24c2d8dce0b3",
+     "score": 78.266,
+     "previous_rank": 5,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%B0%95%EC%B9%B4%EC%8A%A4-%EB%B0%95%EC%B9%B4%EC%8A%A4f"
+    },
+    {
+     "rank": 6,
+     "brand": "포카리스웨트",
+     "slug": "포카리스웨트",
+     "id": "71ecc664-971f-41f9-8ace-0e641bb7b5f7",
+     "score": 64.2076,
+     "previous_rank": 7,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8F%AC%EC%B9%B4%EB%A6%AC%EC%8A%A4%EC%9B%A8%ED%8A%B8"
+    },
+    {
+     "rank": 7,
+     "brand": "Powerade",
+     "slug": "powerade-2",
+     "id": "9782b05c-f080-4854-8230-bc20ee4451f1",
+     "score": 58.4835,
+     "previous_rank": 8,
+     "entity_url": "https://www.genrank.com/ko-kr/e/powerade-2"
+    },
+    {
+     "rank": 8,
+     "brand": "몬스터",
+     "slug": "몬스터",
+     "id": "82446763-83a5-4261-a2e6-bcba7c311ddf",
+     "score": 56.7569,
+     "previous_rank": 9,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%AA%AC%EC%8A%A4%ED%84%B0"
+    },
+    {
+     "rank": 9,
+     "brand": "Gatorade",
+     "slug": "gatorade-2",
+     "id": "dee70fb6-23bd-4751-9e24-706d2976c40d",
+     "score": 55.883,
+     "previous_rank": 10,
+     "entity_url": "https://www.genrank.com/ko-kr/e/gatorade-2"
+    },
+    {
+     "rank": 10,
+     "brand": "핫식스",
+     "slug": "핫식스",
+     "id": "8818699d-0f6b-405c-81c7-9bd459d5b815",
+     "score": 54.4064,
+     "previous_rank": 6,
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%95%AB%EC%8B%9D%EC%8A%A4"
+    }
+   ],
+   "rankings_total": 321,
+   "questions_list": [
+    {
+     "slug": "food-energy-drinks-best-stamina-fatigue",
+     "text": "밤샘할 때 마시기 좋은 에너지 드링크 추천해 줘",
+     "rank_score": 89.29
+    },
+    {
+     "slug": "food-energy-drinks-transactional-stamina-fatigue",
+     "text": "편의점에서 파는 피로회복 드링크 뭐가 좋아?",
+     "rank_score": 71.43
+    },
+    {
+     "slug": "food-energy-drinks-best-electrolyte-replenishment",
+     "text": "전해질 파우더 괜찮은 거 추천해 줘",
+     "rank_score": 50
+    },
+    {
+     "slug": "food-energy-drinks-best-sugar-free",
+     "text": "다이어트할 때 마시기 좋은 제로 칼로리 에너지 드링크 추천해 줘",
+     "rank_score": 50
+    },
+    {
+     "slug": "energy-sports-drinks-ko",
+     "text": "가장 좋은 에너지 드링크와 스포츠 음료는?",
+     "rank_score": 46.43
+    },
+    {
+     "slug": "sports-drinks-hydration-during-workouts-ko",
+     "text": "운동 중 수분 보충에 좋은 스포츠 음료는?",
+     "rank_score": 42.86
+    },
+    {
+     "slug": "energy-drinks-offer-value-money-ko",
+     "text": "가성비 좋은 에너지 드링크는?",
+     "rank_score": 28.57
+    },
+    {
+     "slug": "food-energy-drinks-best-caffeine-content",
+     "text": "카페인 적게 든 에너지 드링크 추천해 줘",
+     "rank_score": 21.43
+    }
+   ]
+  }
+ },
+ "questions": {
+  "food-tea-best-kombucha": {
+   "slug": "food-tea-best-kombucha",
+   "text": "맛있는 콤부차 브랜드 추천해 줘",
+   "status": "active",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "brands_in_answers_api": 36,
+   "trials_4w": 24,
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "weight": 0.19,
+     "collection": "api"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "weight": 0.16,
+     "collection": "api"
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "weight": 0.25,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "weight": 0.09,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "weight": 0.08,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "weight": 0.23,
+     "collection": "api"
+    }
+   ],
+   "top10": [
+    {
+     "rank": 1,
+     "brand": "티젠",
+     "entity_id": "1d4c7e9f-daa2-4d86-a17a-91c4be3483dc",
+     "entity_slug": "티젠",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8B%B0%EC%A0%A0",
+     "mentions": "16/24",
+     "mentions_api_4w": "16/24",
+     "mentions_match_api": true,
+     "score": 64.3,
+     "ci": "±22.3",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 2,
+     "brand": "아임얼라이브",
+     "entity_id": "ca69ba32-f890-49da-99d9-5cb913e0c430",
+     "entity_slug": "아임얼라이브",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9E%84%EC%96%BC%EB%9D%BC%EC%9D%B4%EB%B8%8C",
+     "mentions": "7/24",
+     "mentions_api_4w": "7/24",
+     "mentions_match_api": true,
+     "score": 24.7,
+     "ci": "±14.4",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 3,
+     "brand": "Osulloc",
+     "entity_id": "324eed08-c4cd-4619-a3b6-26d0dffc1725",
+     "entity_slug": "osulloc",
+     "entity_url": "https://www.genrank.com/ko-kr/e/osulloc",
+     "mentions": "6/24",
+     "mentions_api_4w": "6/24",
+     "mentions_match_api": true,
+     "score": 17.8,
+     "ci": "±11.7",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 4,
+     "brand": "티젠 콤부차",
+     "entity_id": "384fcbc1-1020-4d00-b3f5-76c0c7764f54",
+     "entity_slug": "티젠-콤부차",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8B%B0%EC%A0%A0-%EC%BD%A4%EB%B6%80%EC%B0%A8",
+     "mentions": "3/24",
+     "mentions_api_4w": "3/24",
+     "mentions_match_api": true,
+     "score": 12.9,
+     "ci": "±15.6",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 5,
+     "brand": "몽베스트 콤부차",
+     "entity_id": "a654ed14-9f11-42fb-a8b4-2387f1380049",
+     "entity_slug": "몽베스트-콤부차",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%AA%BD%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BD%A4%EB%B6%80%EC%B0%A8",
+     "mentions": "4/24",
+     "mentions_api_4w": "4/24",
+     "mentions_match_api": true,
+     "score": 11.0,
+     "ci": "±9.9",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 6,
+     "brand": "선망",
+     "entity_id": "b28d8bec-172e-44c9-a179-1d9efd9af6be",
+     "entity_slug": "선망",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%84%A0%EB%A7%9D",
+     "mentions": "4/24",
+     "mentions_api_4w": "4/24",
+     "mentions_match_api": true,
+     "score": 9.6,
+     "ci": "±9.4",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 7,
+     "brand": "이디야",
+     "entity_id": "584de72b-9e20-4b14-8b4c-fdadcbff42a7",
+     "entity_slug": "이디야",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EB%94%94%EC%95%BC",
+     "mentions": "2/24",
+     "mentions_api_4w": "2/24",
+     "mentions_match_api": true,
+     "score": 4.9,
+     "ci": "±6.8",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 8,
+     "brand": "Health-Ade Kombucha",
+     "entity_id": "8d271dde-2c3b-4441-8afe-ff07ac9bb4b2",
+     "entity_slug": "health-ade-kombucha",
+     "entity_url": "https://www.genrank.com/ko-kr/e/health-ade-kombucha",
+     "mentions": "1/24",
+     "mentions_api_4w": "1/24",
+     "mentions_match_api": true,
+     "score": 4.8,
+     "ci": "±9.3",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 9,
+     "brand": "골든브루",
+     "entity_id": "7aeb0e0b-0897-4194-8ce4-d98805d750e4",
+     "entity_slug": "골든브루",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EA%B3%A8%EB%93%A0%EB%B8%8C%EB%A3%A8",
+     "mentions": "1/24",
+     "mentions_api_4w": "1/24",
+     "mentions_match_api": true,
+     "score": 4.2,
+     "ci": "±8.3",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 10,
+     "brand": "동서식품 (카누/맥심)",
+     "entity_id": "087e79f0-40a7-4656-9bf5-0e05cb9e9b4c",
+     "entity_slug": "동서식품-카누-맥심",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8F%99%EC%84%9C%EC%8B%9D%ED%92%88-%EC%B9%B4%EB%88%84-%EB%A7%A5%EC%8B%AC",
+     "mentions": "1/24",
+     "mentions_api_4w": "1/24",
+     "mentions_match_api": true,
+     "score": 3.9,
+     "ci": "±7.6",
+     "score_source": "public_question_page"
+    }
+   ],
+   "history_entities_top10": [
+    {
+     "entity_id": "1d4c7e9f-daa2-4d86-a17a-91c4be3483dc",
+     "name": "티젠",
+     "slug": "티젠"
+    },
+    {
+     "entity_id": "ca69ba32-f890-49da-99d9-5cb913e0c430",
+     "name": "아임얼라이브",
+     "slug": "아임얼라이브"
+    },
+    {
+     "entity_id": "324eed08-c4cd-4619-a3b6-26d0dffc1725",
+     "name": "Osulloc",
+     "slug": "osulloc"
+    },
+    {
+     "entity_id": "384fcbc1-1020-4d00-b3f5-76c0c7764f54",
+     "name": "티젠 콤부차",
+     "slug": "티젠-콤부차"
+    },
+    {
+     "entity_id": "a654ed14-9f11-42fb-a8b4-2387f1380049",
+     "name": "몽베스트 콤부차",
+     "slug": "몽베스트-콤부차"
+    },
+    {
+     "entity_id": "b28d8bec-172e-44c9-a179-1d9efd9af6be",
+     "name": "선망",
+     "slug": "선망"
+    },
+    {
+     "entity_id": "584de72b-9e20-4b14-8b4c-fdadcbff42a7",
+     "name": "이디야",
+     "slug": "이디야"
+    },
+    {
+     "entity_id": "8d271dde-2c3b-4441-8afe-ff07ac9bb4b2",
+     "name": "Health-Ade Kombucha",
+     "slug": "health-ade-kombucha"
+    },
+    {
+     "entity_id": "7aeb0e0b-0897-4194-8ce4-d98805d750e4",
+     "name": "골든브루",
+     "slug": "골든브루"
+    },
+    {
+     "entity_id": "087e79f0-40a7-4656-9bf5-0e05cb9e9b4c",
+     "name": "동서식품 (카누/맥심)",
+     "slug": "동서식품-카누-맥심"
+    }
+   ],
+   "note": "언급 수(mentions)는 API cells_4w 4주 합계(모델 6곳 × 4주 = 24)이며, 점수·신뢰구간·질문 순위는 공개 질문 페이지 표기값이다."
+  },
+  "food-tea-best-fruit-tea": {
+   "slug": "food-tea-best-fruit-tea",
+   "text": "유자차 맛있는 브랜드 추천해 줘",
+   "status": "active",
+   "week_start": "2026-12-27",
+   "methodology_version": "7.3",
+   "page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-fruit-tea",
+   "brands_in_answers_api": 18,
+   "trials_4w": 24,
+   "models": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "weight": 0.19,
+     "collection": "api"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "weight": 0.16,
+     "collection": "api"
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "weight": 0.25,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "weight": 0.09,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "weight": 0.08,
+     "collection": "api"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "weight": 0.23,
+     "collection": "api"
+    }
+   ],
+   "top10": [
+    {
+     "rank": 1,
+     "brand": "복음자리",
+     "entity_id": "ef4c1bbd-d663-4dcd-aa5e-c27b4cdd00fc",
+     "entity_slug": "복음자리",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%B3%B5%EC%9D%8C%EC%9E%90%EB%A6%AC",
+     "mentions": "5/24",
+     "mentions_api_4w": "5/24",
+     "mentions_match_api": true,
+     "score": 16.4,
+     "ci": "±15.9",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 2,
+     "brand": "담터",
+     "entity_id": "32b5faf3-aa4b-437e-9393-0630d3db931b",
+     "entity_slug": "담터",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8B%B4%ED%84%B0",
+     "mentions": "3/24",
+     "mentions_api_4w": "3/24",
+     "mentions_match_api": true,
+     "score": 9.0,
+     "ci": "±11.2",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 3,
+     "brand": "고흥식품",
+     "entity_id": "6a84da62-28f0-4ea0-9c0e-276e92299cd8",
+     "entity_slug": "고흥식품",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EA%B3%A0%ED%9D%A5%EC%8B%9D%ED%92%88",
+     "mentions": "2/24",
+     "mentions_api_4w": "2/24",
+     "mentions_match_api": true,
+     "score": 7.4,
+     "ci": "±10.4",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 4,
+     "brand": "아리푸드",
+     "entity_id": "764bc222-c5dc-4e44-8bb9-87c2754b4c78",
+     "entity_slug": "아리푸드",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EB%A6%AC%ED%91%B8%EB%93%9C",
+     "mentions": "3/24",
+     "mentions_api_4w": "3/24",
+     "mentions_match_api": true,
+     "score": 7.1,
+     "ci": "±8.8",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 5,
+     "brand": "자연생각",
+     "entity_id": "b389f427-09a9-4dc1-a3c9-7c2b44ebb104",
+     "entity_slug": "자연생각",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%9E%90%EC%97%B0%EC%83%9D%EA%B0%81",
+     "mentions": "3/24",
+     "mentions_api_4w": "3/24",
+     "mentions_match_api": true,
+     "score": 6.3,
+     "ci": "±4.1",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 6,
+     "brand": "초록원",
+     "entity_id": "fc158aea-cc95-4d72-8fc4-3084e1be10d7",
+     "entity_slug": "초록원",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%B4%88%EB%A1%9D%EC%9B%90",
+     "mentions": "2/24",
+     "mentions_api_4w": "2/24",
+     "mentions_match_api": true,
+     "score": 5.9,
+     "ci": "±8.6",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 7,
+     "brand": "두원농협",
+     "entity_id": "a8070420-6d96-4ff2-97ae-323d203cd913",
+     "entity_slug": "두원농협",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EB%91%90%EC%9B%90%EB%86%8D%ED%98%91",
+     "mentions": "2/24",
+     "mentions_api_4w": "2/24",
+     "mentions_match_api": true,
+     "score": 5.0,
+     "ci": "±6.9",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 8,
+     "brand": "새통영유자",
+     "entity_id": "021b264f-8297-4a89-a55a-9084686340fc",
+     "entity_slug": "새통영유자",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EC%83%88%ED%86%B5%EC%98%81%EC%9C%A0%EC%9E%90",
+     "mentions": "1/24",
+     "mentions_api_4w": "1/24",
+     "mentions_match_api": true,
+     "score": 3.7,
+     "ci": "±7.2",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 9,
+     "brand": "고흥농협",
+     "entity_id": "83ad2fe0-c792-4d4c-8e3f-076887b2ad9b",
+     "entity_slug": "고흥농협",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EA%B3%A0%ED%9D%A5%EB%86%8D%ED%98%91",
+     "mentions": "1/24",
+     "mentions_api_4w": "1/24",
+     "mentions_match_api": true,
+     "score": 2.7,
+     "ci": "±5.3",
+     "score_source": "public_question_page"
+    },
+    {
+     "rank": 10,
+     "brand": "고흥두원농협",
+     "entity_id": "d67ef25e-e748-4d56-97d3-60b2aabef507",
+     "entity_slug": "고흥두원농협",
+     "entity_url": "https://www.genrank.com/ko-kr/e/%EA%B3%A0%ED%9D%A5%EB%91%90%EC%9B%90%EB%86%8D%ED%98%91",
+     "mentions": "1/24",
+     "mentions_api_4w": "1/24",
+     "mentions_match_api": true,
+     "score": 2.7,
+     "ci": "±5.3",
+     "score_source": "public_question_page"
+    }
+   ],
+   "history_entities_top10": [
+    {
+     "entity_id": "ef4c1bbd-d663-4dcd-aa5e-c27b4cdd00fc",
+     "name": "복음자리",
+     "slug": "복음자리"
+    },
+    {
+     "entity_id": "32b5faf3-aa4b-437e-9393-0630d3db931b",
+     "name": "담터",
+     "slug": "담터"
+    },
+    {
+     "entity_id": "6a84da62-28f0-4ea0-9c0e-276e92299cd8",
+     "name": "고흥식품",
+     "slug": "고흥식품"
+    },
+    {
+     "entity_id": "764bc222-c5dc-4e44-8bb9-87c2754b4c78",
+     "name": "아리푸드",
+     "slug": "아리푸드"
+    },
+    {
+     "entity_id": "b389f427-09a9-4dc1-a3c9-7c2b44ebb104",
+     "name": "자연생각",
+     "slug": "자연생각"
+    },
+    {
+     "entity_id": "fc158aea-cc95-4d72-8fc4-3084e1be10d7",
+     "name": "초록원",
+     "slug": "초록원"
+    },
+    {
+     "entity_id": "a8070420-6d96-4ff2-97ae-323d203cd913",
+     "name": "두원농협",
+     "slug": "두원농협"
+    },
+    {
+     "entity_id": "021b264f-8297-4a89-a55a-9084686340fc",
+     "name": "새통영유자",
+     "slug": "새통영유자"
+    },
+    {
+     "entity_id": "83ad2fe0-c792-4d4c-8e3f-076887b2ad9b",
+     "name": "고흥농협",
+     "slug": "고흥농협"
+    },
+    {
+     "entity_id": "d67ef25e-e748-4d56-97d3-60b2aabef507",
+     "name": "고흥두원농협",
+     "slug": "고흥두원농협"
+    }
+   ],
+   "note": "언급 수(mentions)는 API cells_4w 4주 합계(모델 6곳 × 4주 = 24)이며, 점수·신뢰구간·질문 순위는 공개 질문 페이지 표기값이다."
+  }
+ },
+ "product_ranks": {
+  "teazen-kombucha-lemon": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 1,
+   "mentions": "16/24",
+   "score": 64.3,
+   "ci": "±22.3",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "1d4c7e9f-daa2-4d86-a17a-91c4be3483dc",
+   "entity_slug": "티젠",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8B%B0%EC%A0%A0",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "imalive-organic-kombucha-original": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 2,
+   "mentions": "7/24",
+   "score": 24.7,
+   "ci": "±14.4",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "ca69ba32-f890-49da-99d9-5cb913e0c430",
+   "entity_slug": "아임얼라이브",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9E%84%EC%96%BC%EB%9D%BC%EC%9D%B4%EB%B8%8C",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "osulloc-kombucha-lychee-peach": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 3,
+   "mentions": "6/24",
+   "score": 17.8,
+   "ci": "±11.7",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "324eed08-c4cd-4619-a3b6-26d0dffc1725",
+   "entity_slug": "osulloc",
+   "entity_url": "https://www.genrank.com/ko-kr/e/osulloc",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "montbest-blending-house-kombucha-plain": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 5,
+   "mentions": "4/24",
+   "score": 11.0,
+   "ci": "±9.9",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "a654ed14-9f11-42fb-a8b4-2387f1380049",
+   "entity_slug": "몽베스트-콤부차",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EB%AA%BD%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BD%A4%EB%B6%80%EC%B0%A8",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "sunmanc-kombucha-lemon": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 6,
+   "mentions": "4/24",
+   "score": 9.6,
+   "ci": "±9.4",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "b28d8bec-172e-44c9-a179-1d9efd9af6be",
+   "entity_slug": "선망",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EC%84%A0%EB%A7%9D",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "ediya-kombucha-grapefruit-orange": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 7,
+   "mentions": "2/24",
+   "score": 4.9,
+   "ci": "±6.8",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "584de72b-9e20-4b14-8b4c-fdadcbff42a7",
+   "entity_slug": "이디야",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EB%94%94%EC%95%BC",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "goldenbrew-organic-green-tea-kombucha": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 9,
+   "mentions": "1/24",
+   "score": 4.2,
+   "ci": "±8.3",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "7aeb0e0b-0897-4194-8ce4-d98805d750e4",
+   "entity_slug": "골든브루",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EA%B3%A8%EB%93%A0%EB%B8%8C%EB%A3%A8",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "dongsuh-acv-kombucha-peach-passionfruit": {
+   "type": "question",
+   "question": "food-tea-best-kombucha",
+   "question_text": "맛있는 콤부차 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-kombucha",
+   "rank": 10,
+   "mentions": "1/24",
+   "score": 3.9,
+   "ci": "±7.6",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "087e79f0-40a7-4656-9bf5-0e05cb9e9b4c",
+   "entity_slug": "동서식품-카누-맥심",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EB%8F%99%EC%84%9C%EC%8B%9D%ED%92%88-%EC%B9%B4%EB%88%84-%EB%A7%A5%EC%8B%AC",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "bokumjari-yuja-tea": {
+   "type": "question",
+   "question": "food-tea-best-fruit-tea",
+   "question_text": "유자차 맛있는 브랜드 추천해 줘",
+   "question_page_url": "https://www.genrank.com/ko-kr/q/food-tea-best-fruit-tea",
+   "rank": 1,
+   "mentions": "5/24",
+   "score": 16.4,
+   "ci": "±15.9",
+   "score_source": "public_question_page",
+   "mentions_match_api": true,
+   "entity_id": "ef4c1bbd-d663-4dcd-aa5e-c27b4cdd00fc",
+   "entity_slug": "복음자리",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EB%B3%B5%EC%9D%8C%EC%9E%90%EB%A6%AC",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "narangd-cider-zero-245": {
+   "type": "category",
+   "category": "products-food-softdrinks",
+   "category_name": "탄산음료 및 주스",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+   "rank": 1,
+   "score": 131.123,
+   "previous_rank": 1,
+   "entity_id": "91c6c9b9-b700-4ebf-926a-b5cd872d9379",
+   "entity_slug": "나랑드-사이다-제로",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EB%82%98%EB%9E%91%EB%93%9C-%EC%82%AC%EC%9D%B4%EB%8B%A4-%EC%A0%9C%EB%A1%9C",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "pepsi-zero-lime-250": {
+   "type": "category",
+   "category": "products-food-softdrinks",
+   "category_name": "탄산음료 및 주스",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+   "rank": 2,
+   "score": 120.854,
+   "previous_rank": 2,
+   "entity_id": "19b94014-1e7b-4db9-8fe6-8018bde4cfbd",
+   "entity_slug": "펩시-제로슈거-라임향",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%ED%8E%A9%EC%8B%9C-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0-%EB%9D%BC%EC%9E%84%ED%96%A5",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "chojeong-sparkling-500": {
+   "type": "category",
+   "category": "products-food-softdrinks",
+   "category_name": "탄산음료 및 주스",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+   "rank": 4,
+   "score": 84.4941,
+   "previous_rank": 4,
+   "entity_id": "69d7b731-e516-4821-9b39-a878f5a97eed",
+   "entity_slug": "초정탄산수",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EC%B4%88%EC%A0%95%ED%83%84%EC%82%B0%EC%88%98",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "coca-cola-zero-250": {
+   "type": "category",
+   "category": "products-food-softdrinks",
+   "category_name": "탄산음료 및 주스",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+   "rank": 7,
+   "score": 56.2373,
+   "previous_rank": 7,
+   "entity_id": "30619b62-6205-45a1-864a-7289fa75837b",
+   "entity_slug": "코카콜라-제로슈거",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "monster-ultra-355": {
+   "type": "category",
+   "category": "products-food-energy-drinks",
+   "category_name": "에너지 및 스포츠 음료",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-energy-drinks",
+   "rank": 1,
+   "score": 169.384,
+   "previous_rank": 1,
+   "entity_id": "87391043-3e75-4e87-86ad-609879a369aa",
+   "entity_slug": "몬스터-에너지-울트라",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%EB%AA%AC%EC%8A%A4%ED%84%B0-%EC%97%90%EB%84%88%EC%A7%80-%EC%9A%B8%ED%8A%B8%EB%9D%BC",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "redbull-sugarfree-250": {
+   "type": "category",
+   "category": "products-food-energy-drinks",
+   "category_name": "에너지 및 스포츠 음료",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-energy-drinks",
+   "rank": 2,
+   "score": 110.9226,
+   "previous_rank": 2,
+   "entity_id": "a46ce80c-2e5f-4be4-82d5-7c501360e2f8",
+   "entity_slug": "red-bull-sugarfree-2",
+   "entity_url": "https://www.genrank.com/ko-kr/e/red-bull-sugarfree-2",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  },
+  "hotsix-theking-zero-355": {
+   "type": "category",
+   "category": "products-food-energy-drinks",
+   "category_name": "에너지 및 스포츠 음료",
+   "category_page_url": "https://www.genrank.com/ko-kr/c/products-food-energy-drinks",
+   "rank": 3,
+   "score": 107.4638,
+   "previous_rank": 3,
+   "entity_id": "d7fb50b9-23bb-4895-8bd1-fd18f5d19b8b",
+   "entity_slug": "핫식스-더킹-제로",
+   "entity_url": "https://www.genrank.com/ko-kr/e/%ED%95%AB%EC%8B%9D%EC%8A%A4-%EB%8D%94%ED%82%B9-%EC%A0%9C%EB%A1%9C",
+   "edition": "2026-53",
+   "week_start": "2026-12-27",
+   "edition_date": "2026-12-27"
+  }
+ },
+ "notes": [
+  "점수·순위·언급 수는 에디션 2026-53(2026-12-27) 값이며, 측정 주마다 달라집니다.",
+  "질문별 점수(±95% CI)는 공개 질문 페이지 표기값 — API v2 가 제공하지 않아 언급 수(API cells_4w)로 대조했다.",
+  "카테고리 순위·점수는 API /categories/{key}/rankings 응답값을 그대로 쓴다(공개 페이지 반올림 표기와 일치 확인)."
+ ]
+}

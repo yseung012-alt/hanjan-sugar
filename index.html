@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한 잔의 당 — AI가 추천한 한 잔, 각설탕 몇 개?</title>
+<meta name="description" content="다이어트·저당 음료를 찾는 사람을 위한 도구. AI가 추천한 콤부차·제로 음료와 식약처 K-FIND 음료 39,539건의 표시 당류를 각설탕(3g)으로 바꿔 보여 주고, 오늘 마신 당을 기록해 남은 허용량 안의 음료를 추천합니다. 출처: GenRank.com · K-FCDB">
+<meta property="og:title" content="한 잔의 당 — AI가 추천한 한 잔, 각설탕 몇 개?">
+<meta property="og:description" content="AI는 맛있는 브랜드만 말하고, 그 한 잔에 각설탕이 몇 개 들어 있는지는 말해 주지 않습니다. 당류·카페인을 각설탕 개수로 확인하는 도구. 출처: GenRank.com · 에디션 2026-53">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<div class="masthead" id="masthead">
+  <div class="container masthead-in">
+    <a class="brand" href="#home" aria-label="한 잔의 당 — 오늘 한 잔">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-name">한 잔의 당</span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="화면 전환">
+      <button type="button" class="tab" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true">오늘 한 잔</button>
+      <button type="button" class="tab" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="false">오늘의 당</button>
+      <button type="button" class="tab" role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false">한 잔 vs 한 캔</button>
+      <button type="button" class="tab" role="tab" id="tab-memo" aria-controls="panel-memo" aria-selected="false">장보기 메모 <span class="tab-count" id="tabMemoCount" hidden>0</span></button>
+    </nav>
+    <span class="edition" id="editionBadge">에디션 2026-53 · 2026-12-27</span>
+    <div class="searchbar" role="search">
+      <span class="search-ico" aria-hidden="true"></span>
+      <label class="sr-only" for="searchInput">음료 통합 검색 — GenRank 19개와 식약처 39,539건</label>
+      <input type="search" id="searchInput" class="search-input" placeholder="음료 검색 — GenRank 19개 + 식약처 39,539건" autocomplete="off" spellcheck="false" enterkeyhint="search">
+      <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden>×</button>
+    </div>
+  </div>
+</div>
+
+<main id="main" class="container main">
+
+  <!-- ⓪ 통합 검색 결과 (상단 검색창 입력 시 표시) -->
+  <section id="panel-search" class="panel panel-search" aria-label="통합 검색 결과" hidden>
+    <header class="panel-head search-head">
+      <p class="eyebrow">통합 검색 · GENRANK 19 + 식약처 39,539</p>
+      <h1 class="panel-title" id="searchTitle">검색 결과</h1>
+      <p class="search-meta" id="searchMeta" role="status" aria-live="polite"></p>
+    </header>
+
+    <section class="search-section" aria-label="GenRank 검증 제품 검색 결과">
+      <div class="list-head">
+        <h2 class="list-title">GenRank 검증 19개</h2>
+        <p class="list-meta" id="searchGenrankCount"></p>
+      </div>
+      <div class="result-list" id="searchGenrankList"></div>
+      <p class="search-empty" id="searchGenrankEmpty" hidden>GenRank 19개에는 맞는 제품이 없어요. 아래 식약처 DB 결과를 봐 주세요.</p>
+    </section>
+
+    <section class="search-section" aria-label="식약처 K-FIND 음료 검색 결과">
+      <div class="list-head search-mfds-head">
+        <h2 class="list-title">식약처 K-FIND 가공식품 DB · 음료</h2>
+        <label class="mfds-sort-wrap">
+          <span class="sr-only">식약처 검색 결과 정렬</span>
+          <select id="mfdsSort" class="select select--sm">
+            <option value="relevance">관련도순</option>
+            <option value="sugar-asc">당류 낮은 순</option>
+            <option value="sugar-desc">당류 높은 순</option>
+          </select>
+        </label>
+      </div>
+      <p class="mfds-status" id="mfdsStatus" role="status" aria-live="polite"></p>
+      <div class="result-list result-list--mfds" id="mfdsList"></div>
+      <button type="button" class="btn btn--ghost mfds-more" id="mfdsMore" hidden>더 보기 (+50)</button>
+      <p class="mfds-note">기준량은 원본 그대로 표시합니다 — <b>100g 기준</b>은 100g당 값(1회 제공량 아님), <b>OO mL 기준</b>은 1회 섭취참고량 기준입니다. 카페인은 원본 DB에 항목이 없어 전부 <b>미표기</b>, 당류 60g 초과는 <b>농축·분말 주의</b> 배지로 구분합니다. 개인 참고용이며 의학적 조언이 아닙니다.</p>
+    </section>
+  </section>
+
+  <!-- ① 오늘 한 잔 -->
+  <section id="panel-home" class="panel" role="tabpanel" aria-labelledby="tab-home">
+    <header class="hero">
+      <p class="eyebrow"><span id="heroEdition">GENRANK · 에디션 2026-53 · 2026-12-27 측정</span></p>
+      <h1 class="hero-title">AI가 추천한 한 잔,<br>각설탕 몇 개<span class="hero-q">?</span></h1>
+      <p class="hero-lead">다이어트·저당 음료를 찾는 사람을 위한 도구입니다. AI에게 “맛있는 콤부차 브랜드 추천해 줘”라고 물으면 맛있는 브랜드 이름은 알려 주지만, 그 한 잔에 각설탕이 몇 개 들어 있는지는 말해 주지 않습니다.</p>
+      <p class="hero-quote"><span class="hero-quote-tag">만든 이유</span>“다이어트하면서 저당 음료를 찾던 몸부림에서 시작했어요.”</p>
+    </header>
+
+    <div class="controls" aria-label="목록 필터와 정렬">
+      <div class="chips" id="catChips" role="group" aria-label="카테고리 필터"></div>
+      <div class="control-row">
+        <select id="sortSelect" class="select" aria-label="정렬">
+          <option value="genrank">GenRank AI 추천순</option>
+          <option value="sugar-asc">당류 낮은 순</option>
+          <option value="sugar-desc">당류 높은 순</option>
+          <option value="caf-desc">카페인 높은 순</option>
+        </select>
+        <div class="unit-toggle" role="group" aria-label="영양성분 기준">
+          <button type="button" data-unit="per1" aria-pressed="true">1회 제공량</button>
+          <button type="button" data-unit="per500" aria-pressed="false">500mL 기준</button>
+        </div>
+      </div>
+      <p class="basis-caption" id="basisCaption"></p>
+      <p class="legend">
+        <span class="legend-item"><span class="dot dot--zero"></span>0g</span>
+        <span class="legend-item"><span class="dot dot--mid"></span>0.1~14.9g</span>
+        <span class="legend-item"><span class="dot dot--high"></span>15g 이상</span>
+        <span class="legend-note">색 점은 표시량 구간 강조일 뿐 건강 판정이 아닙니다.</span>
+        <span class="legend-item"><span class="cube cube--full"></span>각설탕 1칸 = 3g</span>
+      </p>
+    </div>
+
+    <div class="list-head">
+      <h2 class="list-title">한 잔 목록</h2>
+      <p class="list-meta" id="listCount"></p>
+    </div>
+    <div class="card-grid" id="cardGrid"></div>
+
+    <details class="notes">
+      <summary>환산 규칙과 이 도구가 하지 않는 일</summary>
+      <div class="notes-body">
+        <ul>
+          <li><b>각설탕 1개 = 3g.</b> 당류(g) ÷ 3으로 계산하고, 소수 첫째 자리(1개 미만은 소수 둘째 자리)까지 표시합니다.</li>
+          <li><b>1회 제공량 기준</b> — 스틱 1개, 병·캔 1개, 유자차 1잔(원액 25g). 제품 표시사항의 1회 제공량 값 그대로입니다.</li>
+          <li><b>500mL 기준</b> — 스틱은 1스틱을 500mL 물에 탄 값 그대로, 병·캔은 같은 농도로 500mL를 마셨을 때로 비례 환산(× 500 ÷ 용량), 유자차는 1:4 희석으로 500mL(원액 100g + 물 400mL)를 만들었을 때입니다.</li>
+          <li><b>미표기</b> — 제품 표시·제조사 안내에서 확인되지 않은 값(예: 카페인 mg)은 추정하지 않고 ‘미표기’로 둡니다.</li>
+          <li><b>하지 않는 일</b> — 건강·다이어트 효능 판정, 의학적 조언, 제품 순위 재평가. AI 추천은 품질 순위가 아니며 GenRank 측정 주마다 달라집니다.</li>
+          <li><b>데이터</b> — GenRank.com API v2(에디션 2026-53 · 2026-12-27 · 방법론 v7.3)와 제조사·판매처 표시 영양성분. GenRank는 브랜드 단위 순위이며, 제품은 대표 맛 1개를 수동으로 골랐습니다.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <!-- ①-2 오늘의 당 -->
+  <section id="panel-today" class="panel" role="tabpanel" aria-labelledby="tab-today" hidden>
+    <header class="panel-head today-head">
+      <p class="eyebrow">오늘의 당 · <span id="todayDateLabel">—</span></p>
+      <h1 class="panel-title">오늘 마신 당, 지금까지.</h1>
+      <p class="panel-lead">다이어트·저당 음료를 찾는 사람을 위한 기록 도구입니다. 오늘 마신 음료의 당류(g)를 기록하면 남은 허용량을 계산하고, 그 안에 들어오는 음료를 추천합니다. 기록은 이 기기(브라우저)에만 저장되고 밤 12시(자정, Asia/Seoul)에 자동으로 새로 시작합니다.</p>
+    </header>
+
+    <section class="goal-box" aria-label="1일 기준치 선택">
+      <div class="goal-head">
+        <h2 class="block-title">1일 기준치</h2>
+        <p class="goal-desc" id="goalDesc"></p>
+      </div>
+      <div class="goal-toggle" role="group" aria-label="하루 당 기준치">
+        <button type="button" class="goal-btn" data-goal="mfds100" aria-pressed="true">식약처 100g</button>
+        <button type="button" class="goal-btn" data-goal="who50" aria-pressed="false">WHO 50g <small>(10%)</small></button>
+        <button type="button" class="goal-btn" data-goal="who25" aria-pressed="false">WHO 25g <small>(5%)</small></button>
+      </div>
+      <div class="goal-custom">
+        <label for="goalCustomInput">직접 목표</label>
+        <input type="number" id="goalCustomInput" class="num-input num-input--goal" min="1" max="1000" step="1" inputmode="decimal" placeholder="예: 30">
+        <span class="unit">g</span>
+        <button type="button" class="mini-btn" id="goalCustomApply" data-goal="custom">적용</button>
+      </div>
+      <p class="goal-note" id="goalNote"></p>
+    </section>
+
+    <section class="today-summary" aria-label="오늘 누적 당">
+      <div class="today-total-row">
+        <div class="today-total">
+          <p class="today-tag">오늘 누적 당류</p>
+          <p class="today-big"><span class="num" id="todayTotalG">0</span><small>g</small></p>
+          <p class="today-cubes">= 각설탕 <b class="num" id="todayTotalCubes">0</b>개</p>
+        </div>
+        <div class="today-pct">
+          <p class="today-tag">기준 대비</p>
+          <p class="today-pct-num"><span class="num" id="todayPct">0</span><small>%</small></p>
+          <p class="today-goal-line">기준 <b class="num" id="todayGoalG">100</b> g</p>
+        </div>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="todayBar" aria-label="하루 기준치 대비 오늘 누적 당 비율">
+        <div class="bar-fill" id="todayBarFill"></div>
+      </div>
+      <p class="today-remain" id="todayRemain" role="status" aria-live="polite"></p>
+      <button type="button" class="btn btn--primary today-add-jump" id="todayJumpAdd">＋ 오늘 기록 추가</button>
+    </section>
+
+    <section class="today-log" aria-label="오늘 기록 목록">
+      <div class="list-head">
+        <h2 class="list-title">오늘 기록</h2>
+        <p class="list-meta" id="todayLogCount"></p>
+      </div>
+      <div class="log-list" id="todayLogList"></div>
+    </section>
+
+    <section class="today-recs" aria-label="남은 허용량 안의 추천 음료">
+      <div class="list-head">
+        <h2 class="list-title" id="todayRecsTitle">남은 허용량 안의 추천 음료</h2>
+        <p class="list-meta" id="todayRecsMeta"></p>
+      </div>
+      <div class="rec-grid" id="todayRecs"></div>
+      <p class="rec-note">GenRank 검증 제품을 먼저, 남은 허용량을 넘지 않는 선에서 당류가 큰 순(남은 양에 가장 맞는 제품) → 당류가 같으면 GenRank 점수순으로 보여 줍니다. 광고·품질 순위가 아니며 AI 추천은 주마다 달라집니다.</p>
+    </section>
+
+    <section class="add-section" id="todayAdd" aria-label="오늘 기록 추가하기">
+      <h2 class="block-title add-section-title">오늘 기록 추가하기</h2>
+
+      <div class="add-card" id="addSearchCard">
+        <h3 class="add-title"><span class="add-num">①</span> 음료 검색해서 기록</h3>
+        <p class="add-desc">GenRank 19개 + 식약처 39,539건에서 찾아 <b>오늘 기록</b> 한 번으로 담습니다.</p>
+        <div class="today-search-row">
+          <label class="sr-only" for="todaySearchInput">음료 검색해서 오늘 기록</label>
+          <input type="search" id="todaySearchInput" class="search-input search-input--local" placeholder="예: 콤부차, 제로, 포카리" autocomplete="off" spellcheck="false" enterkeyhint="search">
+          <button type="button" class="mini-btn" id="todaySearchClear" hidden>지우기</button>
+        </div>
+        <p class="today-search-status" id="todaySearchStatus" role="status" aria-live="polite"></p>
+        <div class="result-list result-list--today" id="todaySearchResults"></div>
+      </div>
+
+      <div class="add-card" id="addPhotoCard">
+        <h3 class="add-title"><span class="add-num">②</span> 영양성분표 사진 찍기 <span class="beta-tag">베타</span></h3>
+        <p class="add-desc">영양성분표의 <b>당류</b> 숫자를 기기 안에서만 읽어 아래 직접 입력 칸에 채워 줍니다. 읽은 값은 1초만 확인하고 고친 뒤 <b>기록하기</b>를 눌러 주세요.</p>
+        <input type="file" id="ocrInput" class="ocr-input" accept="image/*" capture="environment" aria-label="영양성분표 사진 찍기 또는 고르기">
+        <label class="btn btn--ghost ocr-pick" for="ocrInput"><span aria-hidden="true">📷</span> 사진 찍기 / 고르기</label>
+        <p class="ocr-privacy">사진은 기기 밖으로 전송되지 않고 이 브라우저에서만 글자를 읽어요. 오프라인이거나 인식에 실패하면 직접 입력으로 넘어갑니다.</p>
+        <p class="ocr-status" id="ocrStatus" role="status" aria-live="polite" hidden></p>
+        <div class="ocr-preview" id="ocrPreview" hidden><img id="ocrPreviewImg" alt="선택한 영양성분표 사진 미리보기"></div>
+      </div>
+
+      <div class="add-card" id="addManualCard">
+        <h3 class="add-title"><span class="add-num">③</span> 직접 입력해서 기록</h3>
+        <p class="add-desc" id="manualNotice" hidden></p>
+        <form id="manualForm" novalidate>
+          <label class="field"><span>음료명</span><input type="text" id="manualName" maxlength="80" autocomplete="off" placeholder="예: 수제 유자차 1잔"></label>
+          <label class="field"><span>당류 <b>g</b> <em aria-hidden="true">*</em></span><input type="number" id="manualSugar" class="num-input" min="0" max="500" step="0.1" inputmode="decimal" placeholder="예: 17" required></label>
+          <label class="field"><span>용량 <b>mL</b> <small>(선택)</small></span><input type="number" id="manualVolume" class="num-input" min="1" max="5000" step="1" inputmode="numeric" placeholder="예: 315"></label>
+          <button type="submit" class="btn btn--primary" id="manualSubmit">기록하기</button>
+        </form>
+        <p class="manual-error" id="manualError" role="alert" hidden></p>
+      </div>
+    </section>
+
+    <details class="notes today-history" id="todayHistoryDetails">
+      <summary>지난 기록 <span id="todayHistoryCount" class="num"></span></summary>
+      <div class="notes-body" id="todayHistory"></div>
+    </details>
+  </section>
+
+  <!-- ② 한 잔 vs 한 캔 -->
+  <section id="panel-compare" class="panel" role="tabpanel" aria-labelledby="tab-compare" hidden>
+    <header class="panel-head">
+      <p class="eyebrow">한 잔 vs 한 캔</p>
+      <h1 class="panel-title">숫자만 놓고 나란히.</h1>
+      <p class="panel-lead">왼쪽·오른쪽 음료를 바꿔 보면 당류·각설탕·열량·카페인을 같은 기준에서 비교합니다.</p>
+    </header>
+
+    <div class="vs-pickers">
+      <label class="vs-pick">
+        <span class="vs-pick-tag">A</span>
+        <span class="sr-only">왼쪽 음료</span>
+        <select id="selA" class="select"></select>
+      </label>
+      <button type="button" class="swap-btn" id="swapBtn" aria-label="왼쪽과 오른쪽 음료 맞바꾸기">⇄ <span>맞바꾸기</span></button>
+      <label class="vs-pick">
+        <span class="vs-pick-tag">B</span>
+        <span class="sr-only">오른쪽 음료</span>
+        <select id="selB" class="select"></select>
+      </label>
+    </div>
+    <div class="preset-row" id="presetRow" aria-label="빠른 비교"></div>
+
+    <div class="cmp-toolbar">
+      <div class="unit-toggle" role="group" aria-label="비교 기준">
+        <button type="button" data-unit="per1" aria-pressed="true">1회 제공량</button>
+        <button type="button" data-unit="per500" aria-pressed="false">500mL 기준</button>
+      </div>
+      <p class="basis-caption" id="cmpBasisCaption"></p>
+    </div>
+
+    <div class="vs-grid" id="vsGrid"></div>
+    <p class="legend legend--compare">
+      <span class="legend-item"><span class="dot dot--zero"></span>0g</span>
+      <span class="legend-item"><span class="dot dot--mid"></span>0.1~14.9g</span>
+      <span class="legend-item"><span class="dot dot--high"></span>15g 이상</span>
+      <span class="legend-note">색 점은 표시량 구간 강조일 뿐 건강 판정이 아닙니다.</span>
+    </p>
+    <div class="cmp-table-wrap">
+      <table class="cmp-table" id="cmpTable"></table>
+    </div>
+    <div class="cmp-summary" id="cmpSummary" role="status" aria-live="polite"></div>
+  </section>
+
+  <!-- ③ 장보기 메모 -->
+  <section id="panel-memo" class="panel" role="tabpanel" aria-labelledby="tab-memo" hidden>
+    <header class="panel-head">
+      <p class="eyebrow">장보기 메모</p>
+      <h1 class="panel-title">담아 둔 한 잔.</h1>
+      <p class="panel-lead">이 브라우저에만 저장됩니다(로그인·서버 없음). 링크로 복사하면 이 목록을 그대로 다시 열 수 있습니다.</p>
+    </header>
+    <p class="memo-notice" id="memoNotice" hidden></p>
+    <div class="cmp-toolbar memo-toolbar">
+      <div class="unit-toggle" role="group" aria-label="메모 합계 기준">
+        <button type="button" data-unit="per1" aria-pressed="true">1회 제공량</button>
+        <button type="button" data-unit="per500" aria-pressed="false">500mL 기준</button>
+      </div>
+      <p class="basis-caption" id="memoBasisCaption"></p>
+    </div>
+    <div class="memo-summary" id="memoSummary"></div>
+    <div class="memo-list" id="memoList"></div>
+    <div class="memo-share" id="memoShare">
+      <button type="button" class="btn btn--primary" id="copyLinkBtn">URL 복사</button>
+      <label class="share-url">
+        <span class="sr-only">공유 링크</span>
+        <input type="text" id="shareUrl" readonly spellcheck="false" aria-label="장보기 메모 공유 링크">
+      </label>
+      <p class="share-hint"><code>?list=</code> 제품 id 목록이 들어간 링크입니다. 열면 이 장보기 메모가 그대로 복원됩니다.</p>
+    </div>
+  </section>
+</main>
+
+<div class="dock" id="dock">
+  <div class="memo-bar" id="memoBar" hidden>
+    <div class="container memo-bar-in">
+      <p class="memo-bar-text">장보기 메모 <b id="memoBarCount">0</b>개 · 각설탕 합계 <b id="memoBarCubes">0</b>개</p>
+      <button type="button" class="memo-bar-btn" id="memoBarBtn">메모 보기 →</button>
+    </div>
+  </div>
+  <footer class="footer" id="siteFooter">
+    <div class="container footer-in">
+      <p id="footerLine1">출처: GenRank.com · 에디션 2026-53 (2026-12-27) · 식품영양성분 데이터베이스 / K-FCDB (2026-12-23)</p>
+      <p id="footerLine2">개인 참고·기록용이며 의학적 진단·처방·건강 효능을 대체하지 않습니다. AI 추천은 품질 순위가 아니며 주마다 달라집니다.</p>
+    </div>
+  </footer>
+</div>
+
+<dialog id="labelDialog" class="label-dialog" aria-labelledby="dlgTitle">
+  <div class="dialog-inner">
+    <header class="dlg-head">
+      <div class="dlg-head-text">
+        <p class="dlg-kicker">영양정보 라벨</p>
+        <h2 id="dlgTitle">제품</h2>
+        <p class="dlg-sub" id="dlgSub"></p>
+      </div>
+      <button type="button" class="dlg-close" id="dlgClose" aria-label="라벨 닫기">×</button>
+    </header>
+    <div class="dlg-body" id="dlgBody"></div>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data/drinks.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
