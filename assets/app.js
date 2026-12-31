@@ -111,7 +111,7 @@
     return '지금은 ‘500mL 기준’ — 스틱은 1스틱을 500mL에 탄 값 그대로, 병·캔은 같은 농도로 500mL를 마셨을 때(× 500 ÷ 용량), 유자차는 1:4 희석 500mL(원액 100g + 물 400mL).';
   }
 
-  /* ───────────── 장보기 메모 저장 ───────────── */
+  /* ───────────── 찜·장보기 저장 ───────────── */
   function loadMemo() {
     try {
       var raw = localStorage.getItem(MEMO_KEY);
@@ -167,7 +167,7 @@
       : '<span class="badge-caf">' + esc(cafText(p, state.basis)) + '</span>';
     return '<article class="card" data-id="' + esc(p.id) + '" tabindex="0" aria-label="' + esc(p.name) + ' — 영양정보 라벨 열기">' +
       '<div class="card-top">' + badge +
-        '<button type="button" class="memo-btn" data-memo="' + esc(p.id) + '" aria-pressed="' + inMemo + '" aria-label="' + esc(p.name) + ' 장보기 메모 ' + (inMemo ? '빼기' : '담기') + '">' + (inMemo ? '✓ 담김' : '＋ 담기') + '</button>' +
+        '<button type="button" class="memo-btn" data-memo="' + esc(p.id) + '" aria-pressed="' + inMemo + '" aria-label="' + esc(p.name) + ' 찜·장보기 ' + (inMemo ? '빼기' : '담기') + '">' + (inMemo ? '✓ 담김' : '＋ 담기') + '</button>' +
       '</div>' +
       '<p class="card-brand">' + esc(p.brand) + '</p>' +
       '<h3 class="card-name">' + esc(p.shortName) + '</h3>' +
@@ -340,7 +340,7 @@
     });
   }
 
-  /* ───────────── ③ 장보기 메모 ───────────── */
+  /* ───────────── ③ 찜·장보기 ───────────── */
   function memoItemHTML(p) {
     var v = vals(p, state.basis);
     var caf = v.caffeine == null ? '미표기' : trimNum(v.caffeine) + ' mg';
@@ -359,7 +359,7 @@
   function renderMemo() {
     var notice = $('memoNotice');
     notice.hidden = !state.fromLink;
-    if (state.fromLink) notice.textContent = '공유 링크(?list=)에서 장보기 메모 ' + state.memo.length + '개를 불러왔어요.';
+    if (state.fromLink) notice.textContent = '공유 링크(?list=)에서 찜·장보기 ' + state.memo.length + '개를 불러왔어요.';
     var memoCap = $('memoBasisCaption');
     if (memoCap) memoCap.textContent = state.basis === 'per1'
       ? '합계는 1회 제공량 기준입니다 — 스틱 1개, 병·캔 1개, 유자차 1잔(원액 25g).'
@@ -418,7 +418,7 @@
       if (b2) b2.focus();
     }
     if (origin !== 'silent') {
-      toast(added ? '장보기 메모에 담았어요 (' + state.memo.length + '개)' : '장보기 메모에서 뺐어요 (' + state.memo.length + '개)');
+      toast(added ? '찜·장보기에 담았어요 (' + state.memo.length + '개)' : '찜·장보기에서 뺐어요 (' + state.memo.length + '개)');
     }
   }
 
@@ -523,7 +523,7 @@
     '</section>';
 
     var actions = '<div class="dlg-actions">' +
-      '<button type="button" class="btn btn--primary" data-memo="' + esc(p.id) + '">' + (inMemo ? '✓ 장보기 메모에서 빼기' : '＋ 장보기 메모에 담기') + '</button>' +
+      '<button type="button" class="btn btn--primary" data-memo="' + esc(p.id) + '">' + (inMemo ? '✓ 찜·장보기에서 빼기' : '＋ 찜·장보기에 담기') + '</button>' +
       '<button type="button" class="btn btn--ghost" data-today-genrank="' + esc(p.id) + '">＋ 오늘 기록</button>' +
       '<button type="button" class="btn btn--ghost" data-close>닫기</button>' +
     '</div>' +

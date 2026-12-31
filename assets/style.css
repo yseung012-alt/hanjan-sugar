@@ -395,7 +395,7 @@ a { color: var(--ink); }
 .summary-sub { font-size: 12.5px; font-weight: 600; line-height: 1.55; color: var(--ink-soft); margin-top: 4px; }
 .summary-foot { font-size: 10.5px; line-height: 1.5; color: var(--muted); margin-top: 6px; }
 
-/* ───────────── ③ 장보기 메모 ───────────── */
+/* ───────────── ③ 찜·장보기 ───────────── */
 .memo-notice { font-size: 12px; font-weight: 700; background: var(--ink); color: #fff; padding: 8px 11px; margin-bottom: 11px; }
 .memo-toolbar { margin-top: 0; margin-bottom: 10px; }
 .memo-summary { margin-bottom: 11px; }

@@ -31,7 +31,7 @@
       <button type="button" class="tab" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true">오늘 한 잔</button>
       <button type="button" class="tab" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="false">오늘의 당</button>
       <button type="button" class="tab" role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false">한 잔 vs 한 캔</button>
-      <button type="button" class="tab" role="tab" id="tab-memo" aria-controls="panel-memo" aria-selected="false">장보기 메모 <span class="tab-count" id="tabMemoCount" hidden>0</span></button>
+      <button type="button" class="tab" role="tab" id="tab-memo" aria-controls="panel-memo" aria-selected="false">찜·장보기 <span class="tab-count" id="tabMemoCount" hidden>0</span></button>
     </nav>
     <span class="edition" id="editionBadge">에디션 2026-53 · 2026-12-27</span>
     <div class="searchbar" role="search">
@@ -288,16 +288,16 @@
     <div class="cmp-summary" id="cmpSummary" role="status" aria-live="polite"></div>
   </section>
 
-  <!-- ③ 장보기 메모 -->
+  <!-- ③ 찜·장보기 -->
   <section id="panel-memo" class="panel" role="tabpanel" aria-labelledby="tab-memo" hidden>
     <header class="panel-head">
-      <p class="eyebrow">장보기 메모</p>
+      <p class="eyebrow">찜·장보기</p>
       <h1 class="panel-title">담아 둔 한 잔.</h1>
       <p class="panel-lead">이 브라우저에만 저장됩니다(로그인·서버 없음). 링크로 복사하면 이 목록을 그대로 다시 열 수 있습니다.</p>
     </header>
     <p class="memo-notice" id="memoNotice" hidden></p>
     <div class="cmp-toolbar memo-toolbar">
-      <div class="unit-toggle" role="group" aria-label="메모 합계 기준">
+      <div class="unit-toggle" role="group" aria-label="찜·장보기 합계 기준">
         <button type="button" data-unit="per1" aria-pressed="true">1회 제공량</button>
         <button type="button" data-unit="per500" aria-pressed="false">500mL 기준</button>
       </div>
@@ -309,9 +309,9 @@
       <button type="button" class="btn btn--primary" id="copyLinkBtn">URL 복사</button>
       <label class="share-url">
         <span class="sr-only">공유 링크</span>
-        <input type="text" id="shareUrl" readonly spellcheck="false" aria-label="장보기 메모 공유 링크">
+        <input type="text" id="shareUrl" readonly spellcheck="false" aria-label="찜·장보기 공유 링크">
       </label>
-      <p class="share-hint"><code>?list=</code> 제품 id 목록이 들어간 링크입니다. 열면 이 장보기 메모가 그대로 복원됩니다.</p>
+      <p class="share-hint"><code>?list=</code> 제품 id 목록이 들어간 링크입니다. 열면 이 찜·장보기가 그대로 복원됩니다.</p>
     </div>
   </section>
 </main>
@@ -319,8 +319,8 @@
 <div class="dock" id="dock">
   <div class="memo-bar" id="memoBar" hidden>
     <div class="container memo-bar-in">
-      <p class="memo-bar-text">장보기 메모 <b id="memoBarCount">0</b>개 · 각설탕 합계 <b id="memoBarCubes">0</b>개</p>
-      <button type="button" class="memo-bar-btn" id="memoBarBtn">메모 보기 →</button>
+      <p class="memo-bar-text">찜·장보기 <b id="memoBarCount">0</b>개 · 각설탕 합계 <b id="memoBarCubes">0</b>개</p>
+      <button type="button" class="memo-bar-btn" id="memoBarBtn">찜·장보기 열기 →</button>
     </div>
   </div>
   <footer class="footer" id="siteFooter">
